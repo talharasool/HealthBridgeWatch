@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rayoff Watch</string>
+    <string name="notification_channel_name">Heart Rate Monitoring</string>
+    <string name="notification_channel_description">Shows when heart rate is being monitored</string>
+</resources>
