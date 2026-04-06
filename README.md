@@ -10,7 +10,7 @@ Samsung Health on the watch measures HR in real-time but only syncs to the phone
 
 - Pure Kotlin + Jetpack Compose for Wear OS
 - **Health Services API** (`MeasureClient`) for real-time HR
-- Writes to the same Firebase project (`ryoff-vr`) as the phone app
+- Writes directly to **Firebase Firestore**
 - Foreground service keeps HR monitoring alive when screen is off
 - 30-second debounce on Firestore writes (~2,880/day, within free tier)
 - Auto-stops monitoring when battery drops below 15%
@@ -56,11 +56,11 @@ app/src/main/java/com/elytrastudios/rayoff/wear/
 
 ### 1. Register the watch app in Firebase
 
-1. Go to [Firebase Console](https://console.firebase.google.com) → Project `ryoff-vr`
+1. Go to [Firebase Console](https://console.firebase.google.com) → your project
 2. Project Settings → Add App → Android
 3. Package name: `com.elytrastudios.rayoff.wear`
 4. Download `google-services.json`
-5. Replace `app/google-services.json` with the downloaded file
+5. Place it in `app/google-services.json`
 
 ### 2. Build
 
